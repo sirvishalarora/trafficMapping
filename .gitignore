@@ -1,0 +1,10 @@
+__pycache__/
+shapeFiles/
+nz_traffic_v2.db
+nz_traffic_test.db
+temp_v2.db
+tomtom_to_linz_mapping.csv
+map_linz_tomtom.py
+process_data.py
+.agents/
+.system_generated/
